@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- 
+        Student Name: Zaki Atef Abu Zarqa
+        University ID: 1320233109
+        Course: Web Development 1 - Semantic Blog Page Task
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة تطوير الويب - زكي عاطف أبو زرقة</title>
+</head>
+<body>
+
+    <!-- 1. Header & Nav: ترويسة الموقع وشريط التنقل -->
+    <header>
+        <h1>مدونة هندسة الحاسوب وتطوير الويب</h1>
+        <p>مقالات تقنية وأكاديمية متخصصة في بناء وتطوير المواقع الحديثة</p>
+
+        <!-- قائمة التنقل الرئيسية -->
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#articles">المقالات</a></li>
+                <li><a href="#about">عن الكاتب</a></li>
+                <li><a href="#contact">التواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- 2. Main: المحتوى الرئيسي للموقع -->
+    <main>
+
+        <!-- 3. Article: المقال الرئيسي -->
+        <article id="articles">
+            <header>
+                <h2>أهمية عناصر HTML5 الدلالية (Semantic HTML) في بناء المواقع الحديثة</h2>
+                <p>
+                    نُشر بواسطة: 
+                    <!-- address & time: معلومات الكاتب وتاريخ النشر -->
+                    <address style="display:inline;">
+                        <a href="mailto:zakizarqa789@gmail.com">زكي عاطف أبو زرقة</a>
+                    </address> 
+                    في تاريخ: 
+                    <time datetime="2026-12-25">25 ديسمبر 2026</time>
+                </p>
+            </header>
+
+            <section>
+                <h3>مقدمة عن العناصر الدلالية</h3>
+                <p>
+                    تعتبر العناصر الدلالية (Semantic Elements) في لغة HTML5 من أهم المفاهيم التي يجب على كل مهندس حاسوب ومطور ويب إتقانها. فهي تعطي معنى واضحاً لكل جزء في الصفحة سواء للمتصفح أو لمحركات البحث (SEO) وتقنيات الوصول الشامل (Accessibility).
+                </p>
+            </section>
+
+            <!-- 4. Figure & Figcaption: توضيح بالصور مع شرح -->
+            <figure>
+                <img src="html5-semantics.png" alt="رسم توضيحي للهيكل الدلالي لصفحات HTML5" width="500">
+                <figcaption>الشكل 1: الهيكل الدلالي المعتمد لصفحات الويب الحديثة باستخدام HTML5.</figcaption>
+            </figure>
+
+            <section>
+                <h3>فوائد استخدام الوسوم الدلالية</h3>
+                <p>
+                    عند استبدال الوسوم العامة مثل <code>&lt;div&gt;</code> بوسوم دلالية مثل <code>&lt;header&gt;</code> و <code>&lt;article&gt;</code>، نتحصل على كود أكثر قراءة وتنظيماً، بالإضافة إلى تحسين ترتيب الموقع في محركات البحث.
+                </p>
+            </section>
+
+            <!-- 5. iframe: تضمين فيديو تعليمي عن HTML5 من يوتيوب -->
+            <section>
+                <h3>فيديو تعليمي توضيحي</h3>
+                <p>يمكنك مشاهدة الشرح التالي لتعلم المزيد حول بناء الصفحات الدلالية في HTML5:</p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/UB1O30fR-EE" title="فيديو شرح HTML5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </section>
+        </article>
+
+        <hr>
+
+        <!-- 6. Aside: الشريط الجانبي للمحتوى التكميلي -->
+        <aside>
+            <h3>مقالات ذات صلة</h3>
+            <ul>
+                <li><a href="#">أساسيات التحكم بالإصدارات باستخدام Git &amp; GitHub</a></li>
+                <li><a href="#">مقدمة في الأنظمة المدمجة ولغة C++</a></li>
+                <li><a href="#">كيف تعمل محركات البحث على تحليل صفحات الويب؟</a></li>
+            </ul>
+
+            <h3>نبذة عن الكاتب</h3>
+            <p>
+                <strong>زكي أبو زرقة</strong>، طالب هندسة حاسوب مهتم بتطوير الويب والتقنيات الحديثة.
+            </p>
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- 7. Footer & Address: التذييل ومعلومات الاتصال -->
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة - مدونة زكي عاطف أبو زرقة (1320233109)</p>
+        <address>
+            فلسطين - خانيونس - الحي الياباني | 
+            البريد الإلكتروني: <a href="mailto:zakizarqa789@gmail.com">zakizarqa789@gmail.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>
